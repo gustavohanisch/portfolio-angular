@@ -749,3 +749,29 @@ Para entrar, o usuário precisa existir no banco (Aula 24):
 
     cd api-node
     node criar-usuario.js email senha
+
+## Organização das telas e requisições:
+
+Tela                 Requisição à API          Precisa de token?
+Portfólio            GET /api/projetos                Não
+Catálogo             GET /api/tecnologias             Não
+Gestão - login       POST /api/login                  Não
+Gestão - carregar    GET /api/projetos/todos          Sim
+projetos         
+Gestão — cadastrar   POST /api/projetos               Sim
+projeto
+Gestão — excluir     DELETE /api/projetos/:id         Sim
+projeto
+
+O que este front ainda não faz
+
+A edição de projetos ainda não está disponível pela interface React, embora a API já possua a rota PUT /api/projetos/:id.
+
+O formulário de contato ainda não envia as informações para o banco de dados; ele apenas trabalha com os dados na própria interface.
+
+## Segurança da área de gestão
+
+Esconder a rota `/gestao` ou controlar sua exibição no React não impede que alguém tente acessar a API diretamente.
+A proteção dos dados é responsabilidade do servidor Node, que verifica o token JWT nas rotas privadas.
+Sem um token válido, as operações protegidas são recusadas com erro HTTP 401.
+Assim, a segurança não depende apenas da interface, mas também da validação feita pela API.
