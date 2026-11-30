@@ -160,6 +160,7 @@ main {
 
 /* BANNER CINEMATOGRÁFICO */
 
+
 main::before {
     content: "RED DEAD REDEMPTION II";
 
@@ -167,7 +168,7 @@ main::before {
     align-items: flex-end;
     justify-content: center;
 
-    height: 370px;
+    height: 420px;
     margin-bottom: 45px;
     padding: 35px;
 
@@ -178,13 +179,13 @@ main::before {
     background:
         linear-gradient(
             to top,
-            rgba(0, 0, 0, 0.95),
-            rgba(0, 0, 0, 0.15) 70%
+            rgba(0, 0, 0, 0.90),
+            rgba(0, 0, 0, 0.05) 75%
         ),
         url("https://www.ireddead.com/content/images/arthur-morgan-1473.jpg");
 
     background-size: cover;
-    background-position: center 30%;
+    background-position: center top;
 
     color: #f4dfbd;
 
@@ -194,16 +195,13 @@ main::before {
 
     text-align: center;
 
-    text-shadow:
-        3px 3px 0 #451b10,
-        5px 5px 12px #000;
+    text-shadow: 3px 3px 5px #000;
 
     box-shadow:
         0 15px 35px rgba(0, 0, 0, 0.8),
         inset 0 -20px 35px rgba(0, 0, 0, 0.4);
-
-    animation: aparecer 1.2s ease;
 }
+
 
 /* ANIMAÇÃO DE ENTRADA */
 
