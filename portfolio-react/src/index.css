@@ -1,21 +1,273 @@
-/* Portfolio em React - estilos globais (Aula 25). Um arquivo só; a Aula 30 cuida do acabamento. */
-* { box-sizing: border-box; }
-body { margin: 0; font-family: Arial, sans-serif; background-color: #f4f6fa; color: #1f2937; }
-header { background-color: #3b579d; color: #ffffff; padding: 12px 24px; display: flex; align-items: center; }
-header h1 { margin: 0; font-size: 20px; flex: 1; }
-nav a { color: #ffffff; margin-left: 16px; text-decoration: none; }
-nav a:hover { text-decoration: underline; }
-main { max-width: 900px; margin: 24px auto; padding: 0 16px; }
-.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
-.card { background-color: #ffffff; border: 1px solid #d9dee8; border-radius: 12px; padding: 16px; }
-.card h3 { margin: 0 0 4px; }
-.card .meta { margin: 0 0 8px; color: #6b7280; font-size: 14px; }
-.card a { color: #3b579d; font-weight: bold; }
-footer { text-align: center; color: #6b7280; padding: 24px; font-size: 14px; }
-.contato { margin-top: 32px; }
-label { display: block; margin: 0 0 12px; font-weight: bold; }
-input, textarea { display: block; width: 100%; margin-top: 4px; padding: 8px; border: 1px solid #d9dee8; border-radius: 8px; font: inherit; }
-button {background-color: #3b579d; color: #ffffff; border: 0; border-radius: 8px; padding: 10px 20px; font: inherit; cursor: pointer; }
-.aviso { color: #2e7d32; font-weight: bold; }
-.erro { color: #b91c1c; font-weight: bold; }
-.catalogo { margin-top: 32px; }
+
+/* =================================
+   RED DEAD REDEMPTION 2 - VELHO OESTE
+================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Georgia, serif;
+    background-color: #211813;
+    background-image:
+        linear-gradient(rgba(25, 15, 10, 0.82), rgba(25, 15, 10, 0.90)),
+        url("https://www.ireddead.com/content/images/arthur-morgan-1473.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: #e8d4b0;
+}
+
+/* CABEÇALHO */
+header {
+    background: linear-gradient(90deg, #180e0b, #54251b, #862d20);
+    color: #f4dfbd;
+    padding: 20px 24px;
+    display: flex;
+    align-items: center;
+    border-bottom: 4px solid #b18a4b;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.6);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 25px;
+    flex: 1;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 5px #000;
+}
+
+/* MENU */
+nav a {
+    color: #e8d4b0;
+    margin-left: 18px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #d99a42;
+    text-decoration: underline;
+}
+
+/* CONTEÚDO */
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 16px;
+}
+
+/* BANNER DO ARTHUR */
+main::before {
+    content: "RED DEAD REDEMPTION II";
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    height: 260px;
+    margin-bottom: 30px;
+    padding: 25px;
+    border: 3px solid #a77b43;
+    border-radius: 5px;
+    background:
+        linear-gradient(0deg, rgba(0,0,0,0.85), transparent 70%),
+        url("https://www.ireddead.com/content/images/arthur-morgan-1473.jpg");
+    background-size: cover;
+    background-position: center 30%;
+    color: #f4dfbd;
+    font-size: 30px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-shadow: 3px 3px 5px #000;
+    text-align: center;
+}
+
+/* CARTÕES */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(145deg, #493126, #281b15);
+    border: 2px solid #89613b;
+    border-radius: 5px;
+    padding: 22px;
+    padding-bottom: 65px;
+    min-height: 170px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #d4a354;
+    box-shadow: 0 8px 20px rgba(180, 125, 55, 0.3);
+}
+
+.card h3 {
+    margin: 0 0 10px;
+    color: #e5b66e;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.card .meta {
+    margin: 0 0 12px;
+    color: #c3a98a;
+    font-size: 14px;
+}
+
+.card a {
+    color: #e5b66e;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.card a:hover {
+    color: #fff0cf;
+    text-decoration: underline;
+}
+
+/* ARMAS DECORATIVAS NOS CARTÕES */
+.card::after {
+    position: absolute;
+    right: 12px;
+    bottom: 8px;
+    font-size: 35px;
+    opacity: 0.9;
+}
+
+.card:nth-child(1)::after {
+    content: "🔫";
+}
+
+.card:nth-child(2)::after {
+    content: "🤠";
+}
+
+.card:nth-child(3)::after {
+    content: "🐎";
+}
+
+.card:nth-child(4)::after {
+    content: "⭐";
+}
+
+/* RODAPÉ */
+footer {
+    text-align: center;
+    color: #c3a98a;
+    padding: 25px;
+    font-size: 14px;
+    background: #180e0b;
+    border-top: 3px solid #89613b;
+}
+
+/* CONTATO */
+.contato {
+    margin-top: 32px;
+    background: rgba(55, 35, 25, 0.95);
+    padding: 22px;
+    border-radius: 5px;
+    border: 2px solid #89613b;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+}
+
+/* ETIQUETAS */
+label {
+    display: block;
+    margin: 0 0 12px;
+    font-weight: bold;
+    color: #e5b66e;
+}
+
+/* CAMPOS DE TEXTO */
+input, textarea {
+    display: block;
+    width: 100%;
+    margin-top: 4px;
+    margin-bottom: 12px;
+    padding: 12px;
+    border: 2px solid #89613b;
+    border-radius: 4px;
+    font: inherit;
+    background: #241812;
+    color: #f4dfbd;
+    outline: none;
+}
+
+input:focus, textarea:focus {
+    border-color: #d4a354;
+    box-shadow: 0 0 8px rgba(212, 163, 84, 0.3);
+}
+
+/* BOTÕES */
+button {
+    background: linear-gradient(135deg, #783323, #a34b2c);
+    color: #fff0cf;
+    border: 2px solid #b18a4b;
+    border-radius: 4px;
+    padding: 12px 22px;
+    font: inherit;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #a34b2c, #c17c38);
+    transform: scale(1.04);
+}
+
+/* MENSAGENS */
+.aviso {
+    color: #9ec17a;
+    font-weight: bold;
+}
+
+.erro {
+    color: #df7560;
+    font-weight: bold;
+}
+
+/* CATÁLOGO */
+.catalogo {
+    margin-top: 32px;
+}
+
+/* TÍTULOS */
+h2 {
+    color: #d9a65e;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-bottom: 2px solid #89613b;
+    padding-bottom: 8px;
+}
+
+/* SELEÇÃO DE TEXTO */
+::selection {
+    background: #a34b2c;
+    color: white;
+}
+
+/* BARRA DE ROLAGEM */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #211813;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #89613b;
+    border-radius: 5px;
+}
