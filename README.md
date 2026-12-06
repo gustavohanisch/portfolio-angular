@@ -775,3 +775,23 @@ Esconder a rota `/gestao` ou controlar sua exibição no React não impede que a
 A proteção dos dados é responsabilidade do servidor Node, que verifica o token JWT nas rotas privadas.
 Sem um token válido, as operações protegidas são recusadas com erro HTTP 401.
 Assim, a segurança não depende apenas da interface, mas também da validação feita pela API.
+
+
+### Aula 29: Publicação do Portfólio
+
+Site: https://gustavohanisch.github.io/2026-DWII-portfolio-angular/
+
+O site do Portfólio fica hospedado no GitHub Pages, que utiliza a pasta `docs/` deste repositório para exibir o conteúdo. Já a API e o banco de dados continuam funcionando pelo Codespace. Por isso, quando ele estiver desligado, o site continuará acessível, mas mostrará um aviso informando que não foi possível carregar os projetos.
+
+Para atualizar a publicação após fazer alterações no front-end, execute os seguintes comandos:
+
+```bash
+cd portfolio-react
+npm run publicar
+cd ..
+git add docs portfolio-react
+git commit -m "Publica o Portfolio"
+git push
+```
+
+Antes de compartilhar o site, é necessário iniciar o Codespace, ligar o banco de dados e a API e alterar a visibilidade da porta 3000 para Public. É importante lembrar que, ao reiniciar o Codespace, essa configuração volta automaticamente para Private.
