@@ -805,3 +805,10 @@ O Portfólio possui uma cópia local dos projetos no arquivo `portfolio-react/pu
 | Portfólio | Exibe os projetos carregados do banco de dados.         | Exibe a cópia local dos projetos e um aviso.                   |
 | Catálogo  | Carrega e exibe as tecnologias da API.                  | Não consegue carregar as tecnologias.                          |
 | Gestão    | Permite login e operações de gerenciamento de projetos. | Não consegue realizar login nem operações que dependem da API. |
+
+### Atualização do site publicado
+
+Novos projetos aparecem sem republicar o site porque são carregados diretamente da API, que consulta o banco de dados.
+A cópia local dos projetos é utilizada como alternativa quando a API está indisponível.
+Alterações no CSS precisam de uma nova publicação, pois modificam os arquivos estáticos do site.
+Para publicar essas alterações, é necessário executar `npm run publicar` e enviar as mudanças para o GitHub.

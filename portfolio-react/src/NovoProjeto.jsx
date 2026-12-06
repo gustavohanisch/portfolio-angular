@@ -87,8 +87,12 @@ function NovoProjeto({ token, projetoEditando, aoSalvar, aoExpirar, aoCancelar }
                 setLinkGithub('');
             }
         } catch (falha) {
-            setErro('Não deu para salvar: ' + falha.message);
-        }
+    if (falha instanceof TypeError) {
+        setErro('Não foi possível conectar à API. Verifique se o servidor está ligado e tente novamente.');
+    } else {
+        setErro('Não deu para salvar: ' + falha.message);
+    }
+}
     }
 
     return (

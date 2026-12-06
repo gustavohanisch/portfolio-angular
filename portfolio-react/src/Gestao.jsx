@@ -1,4 +1,3 @@
-
 import { useEffect, useState } from 'react';
 import API from './api.js';
 import NovoProjeto from './NovoProjeto.jsx';
@@ -13,6 +12,15 @@ function Gestao() {
     const [erro, setErro] = useState('');
     const [avisoLogin, setAvisoLogin] = useState('');
     const [projetoEditando, setProjetoEditando] = useState(null);
+
+// Apresenta uma mensagem amigável quando a API está indisponível.
+    function mensagemFalha(falha) {
+        if (falha instanceof TypeError) {
+            return 'Não foi possível conectar à API. Verifique se o servidor está ligado e tente novamente.';
+        }
+
+        return falha.message;
+    }
 
     // Remove o token e retorna a pessoa para o login.
     function expirarSessao() {
@@ -47,7 +55,7 @@ function Gestao() {
             setAvisoLogin('');
             setSenha('');
         } catch (falha) {
-            setErro('Não deu para entrar: ' + falha.message);
+            setErro('Não deu para entrar: ' + mensagemFalha(falha));
         }
     }
 
@@ -82,7 +90,7 @@ function Gestao() {
 
                 setProjetos(dados);
             } catch (falha) {
-                setErro('Não foi possível carregar os projetos: ' + falha.message);
+                setErro('Não foi possível carregar os projetos: ' + mensagemFalha(falha));
             } finally {
                 setCarregando(false);
             }
@@ -128,7 +136,7 @@ function Gestao() {
                 setProjetoEditando(null);
             }
         } catch (falha) {
-            setErro('Não foi possível excluir o projeto: ' + falha.message);
+            setErro('Não foi possível excluir o projeto: ' + mensagemFalha(falha));
         }
     }
 
