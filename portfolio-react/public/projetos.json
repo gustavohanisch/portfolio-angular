@@ -1,0 +1,66 @@
+[
+  {
+    "id": 36,
+    "nome": "Portfólio em React",
+    "descricao": "",
+    "tecnologias": "PHP e CSS",
+    "link_github": "",
+    "ano": 2026
+  },
+  {
+    "id": 31,
+    "nome": "Projeto de teste",
+    "descricao": "",
+    "tecnologias": "",
+    "link_github": "",
+    "ano": 2026
+  },
+  {
+    "id": 15,
+    "nome": "Sistema de Login com PHP",
+    "descricao": "",
+    "tecnologias": "PHP, MariaDB e CSS",
+    "link_github": "https://github.com/gustavohanisch/2026-DWII/blob/main/04_sessoes/login.php",
+    "ano": 2026
+  },
+  {
+    "id": 5,
+    "nome": "API de Clima",
+    "descricao": "Microsservico que consome uma API publica e devolve a previsao em JSON.",
+    "tecnologias": "PHP, REST",
+    "link_github": "https://github.com/usuario/clima",
+    "ano": 2026
+  },
+  {
+    "id": 4,
+    "nome": "Loja Virtual (prototipo)",
+    "descricao": "Catalogo de produtos com carrinho e checkout simulado.",
+    "tecnologias": "PHP, MariaDB, JavaScript",
+    "link_github": "https://github.com/usuario/loja",
+    "ano": 2024
+  },
+  {
+    "id": 3,
+    "nome": "App de Tarefas",
+    "descricao": "Lista de tarefas com categorias, prazos e filtro por status.",
+    "tecnologias": "JavaScript, HTML, CSS",
+    "link_github": "https://github.com/usuario/tarefas",
+    "ano": 2025
+  },
+  {
+    "id": 2,
+    "nome": "Sistema de Biblioteca",
+    "descricao": "CRUD de acervo e emprestimos, com busca e relatorios.",
+    "tecnologias": "PHP, MariaDB, Bootstrap",
+    "link_github": "https://github.com/usuario/biblioteca",
+    "ano": 2025
+  },
+  {
+    "id": 1,
+    "nome": "Portfolio Pessoal",
+    "descricao": "Site de portfolio responsivo com PHP, PDO e MariaDB, painel admin e login",
+    "tecnologias": "PHP, MariaDB, CSS, Git",
+    "link_github": "https://github.com/gustavohanisch/portfolio-angular/tree/main/portfolio-angular",
+    "ano": 2026
+  }
+]

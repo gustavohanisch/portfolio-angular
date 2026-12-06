@@ -795,3 +795,13 @@ git push
 ```
 
 Antes de compartilhar o site, é necessário iniciar o Codespace, ligar o banco de dados e a API e alterar a visibilidade da porta 3000 para Public. É importante lembrar que, ao reiniciar o Codespace, essa configuração volta automaticamente para Private.
+
+### Funcionamento com a API disponível e indisponível
+
+O Portfólio possui uma cópia local dos projetos no arquivo `portfolio-react/public/projetos.json`. Se a API estiver indisponível, a tela inicial utiliza essa cópia para continuar exibindo os projetos e apresenta um aviso ao visitante.
+
+|    Tela   |                   Com API                               |            Sem a API                                           |
+|           |                                                         |                                                                |
+| Portfólio | Exibe os projetos carregados do banco de dados.         | Exibe a cópia local dos projetos e um aviso.                   |
+| Catálogo  | Carrega e exibe as tecnologias da API.                  | Não consegue carregar as tecnologias.                          |
+| Gestão    | Permite login e operações de gerenciamento de projetos. | Não consegue realizar login nem operações que dependem da API. |
