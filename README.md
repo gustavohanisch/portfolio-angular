@@ -779,7 +779,7 @@ Assim, a segurança não depende apenas da interface, mas também da validação
 
 ### Aula 29: Publicação do Portfólio
 
-Site: https://gustavohanisch.github.io/2026-DWII-portfolio-angular/
+Site: https://gustavohanisch.github.io/portfolio-angular/
 
 O site do Portfólio fica hospedado no GitHub Pages, que utiliza a pasta `docs/` deste repositório para exibir o conteúdo. Já a API e o banco de dados continuam funcionando pelo Codespace. Por isso, quando ele estiver desligado, o site continuará acessível, mas mostrará um aviso informando que não foi possível carregar os projetos.
 
